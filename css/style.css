@@ -1,0 +1,691 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #211914;
+    color: #F2E8D8;
+    font-family: Georgia, serif;
+    line-height: 1.6;
+}
+
+/* CABEÇALHO */
+
+header {
+    background-color: #17110E;
+    padding: 20px 8%;
+    border-bottom: 1px solid #A88B5B;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #C7A66A;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+nav ul li a {
+    color: #F2E8D8;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #C7A66A;
+}
+
+/* SEÇÕES */
+
+section {
+    padding: 100px 10%;
+    text-align: center;
+    scroll-margin-top: 100px;
+}
+
+section h2 {
+    color: #C7A66A;
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+section p {
+    max-width: 750px;
+    margin: 0 auto 15px;
+    font-size: 18px;
+}
+
+/* INÍCIO */
+/* APRESENTAÇÃO INICIAL */
+
+.hero {
+    min-height: 75vh;
+    padding: 80px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+    background-color: #30231B;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 550px;
+    text-align: left;
+}
+
+.hero-subtitle {
+    display: block;
+    color: #C7A66A;
+    letter-spacing: 6px;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    color: #D2B47C;
+    font-size: 55px;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero-content p {
+    font-size: 19px;
+    color: #F2E8D8;
+    margin-bottom: 30px;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 13px 30px;
+    border: 1px solid #C7A66A;
+    color: #C7A66A;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background-color: #C7A66A;
+    color: #211914;
+}
+
+.hero-image {
+    flex: 1;
+    min-height: 420px;
+    max-width: 550px;
+    background:
+        linear-gradient(
+            135deg,
+            #66503A,
+            #241912,
+            #806746
+        );
+    border: 1px solid #A88B5B;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #D2B47C;
+    letter-spacing: 2px;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVIDADE DA APRESENTAÇÃO */
+
+@media (max-width: 768px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 65px 7%;
+        gap: 40px;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-content p {
+        font-size: 17px;
+    }
+
+    .hero-image {
+        width: 100%;
+        min-height: 280px;
+    }
+}
+
+
+/* SEÇÕES ALTERNADAS */
+
+#historia,
+#marcas,
+#contato {
+    background-color: #211914;
+}
+
+#artistas,
+#galeria {
+    background-color: #30231B;
+}
+
+/* RODAPÉ */
+
+footer {
+    background-color: #17110E;
+    padding: 35px;
+    text-align: center;
+    border-top: 1px solid #A88B5B;
+    color: #C7A66A;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 20px 5%;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    section {
+        padding: 70px 6%;
+    }
+
+    #inicio h1 {
+        font-size: 38px;
+    }
+
+    section h2 {
+        font-size: 29px;
+    }
+}
+
+/* NOSSA HISTÓRIA */
+
+.history {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 70px;
+    background-color: #211914;
+    text-align: left;
+}
+
+.history-image {
+    flex: 1;
+    min-height: 430px;
+    background: linear-gradient(
+        135deg,
+        #806746,
+        #30231B,
+        #17110E
+    );
+    border: 1px solid #A88B5B;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #D2B47C;
+    text-align: center;
+    padding: 20px;
+}
+
+.history-content {
+    flex: 1;
+    max-width: 550px;
+}
+
+.section-subtitle {
+    display: block;
+    color: #C7A66A;
+    letter-spacing: 5px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.history-content h2 {
+    color: #D2B47C;
+    font-size: 38px;
+    line-height: 1.3;
+    margin-bottom: 25px;
+}
+
+.history-content p {
+    font-size: 17px;
+    color: #F2E8D8;
+    margin-bottom: 20px;
+}
+
+.history-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    border: 1px solid #C7A66A;
+    color: #C7A66A;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.history-button:hover {
+    background-color: #C7A66A;
+    color: #211914;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    .history {
+        flex-direction: column;
+        gap: 35px;
+        text-align: center;
+    }
+
+    .history-image {
+        width: 100%;
+        min-height: 280px;
+    }
+
+    .history-content h2 {
+        font-size: 30px;
+    }
+}
+
+/* ARTISTAS */
+
+.artists {
+    background-color: #30231B;
+}
+
+.artists-header {
+    margin-bottom: 55px;
+}
+
+.artists-header h2 {
+    font-size: 40px;
+    color: #D2B47C;
+}
+
+.artists-header p {
+    color: #F2E8D8;
+}
+
+/* GRID DE ARTISTAS */
+
+.artists-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.artist-card {
+    background-color: #211914;
+    border: 1px solid #594633;
+    padding: 15px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.artist-card:hover {
+    transform: translateY(-8px);
+    border-color: #C7A66A;
+}
+
+.artist-image {
+    width: 100%;
+    height: 260px;
+    background: linear-gradient(
+        145deg,
+        #806746,
+        #30231B,
+        #17110E
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #D2B47C;
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.artist-card h3 {
+    color: #D2B47C;
+    font-size: 20px;
+    font-weight: normal;
+}
+
+/* RESPONSIVIDADE DOS ARTISTAS */
+
+@media (max-width: 900px) {
+    .artists-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .artists-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .artist-image {
+        height: 320px;
+    }
+}
+
+/* MARCAS */
+
+.brands {
+    background-color: #211914;
+}
+
+.brands-header {
+    margin-bottom: 55px;
+}
+
+.brands-header h2 {
+    font-size: 40px;
+    color: #D2B47C;
+}
+
+.brands-header p {
+    color: #F2E8D8;
+}
+
+.brands-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.brand-card {
+    padding: 20px;
+    background-color: #30231B;
+    border: 1px solid #594633;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.brand-card:hover {
+    transform: translateY(-8px);
+    border-color: #C7A66A;
+}
+
+.brand-image {
+    width: 100%;
+    height: 180px;
+    background: linear-gradient(
+        135deg,
+        #66503A,
+        #211914,
+        #806746
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #D2B47C;
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.brand-card h3 {
+    color: #D2B47C;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.brand-card p {
+    font-size: 15px;
+    color: #F2E8D8;
+}
+
+/* RESPONSIVIDADE DAS MARCAS */
+
+@media (max-width: 900px) {
+    .brands-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .brands-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* GALERIA DE PRODUTOS */
+
+.gallery {
+    background-color: #30231B;
+}
+
+.gallery-header {
+    margin-bottom: 55px;
+}
+
+.gallery-header h2 {
+    color: #D2B47C;
+    font-size: 40px;
+}
+
+.gallery-header p {
+    color: #F2E8D8;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.gallery-item {
+    text-align: center;
+}
+
+.gallery-image {
+    width: 100%;
+    height: 320px;
+    background: linear-gradient(
+        145deg,
+        #806746,
+        #30231B,
+        #17110E
+    );
+    border: 1px solid #594633;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #D2B47C;
+    padding: 15px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.gallery-image:hover {
+    transform: scale(1.03);
+    border-color: #C7A66A;
+}
+
+.gallery-item h3 {
+    color: #D2B47C;
+    font-size: 18px;
+    font-weight: normal;
+    margin-top: 18px;
+}
+
+/* RESPONSIVIDADE DA GALERIA */
+
+@media (max-width: 900px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-image {
+        height: 350px;
+    }
+}
+
+/* CONTATO */
+
+.contact {
+    background-color: #211914;
+}
+
+.contact-header {
+    margin-bottom: 55px;
+}
+
+.contact-header h2 {
+    color: #D2B47C;
+    font-size: 40px;
+}
+
+.contact-header p {
+    color: #F2E8D8;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contact-card {
+    background-color: #30231B;
+    border: 1px solid #594633;
+    padding: 35px 25px;
+    transition: border-color 0.3s;
+}
+
+.contact-card:hover {
+    border-color: #C7A66A;
+}
+
+.contact-card h3 {
+    color: #D2B47C;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.contact-card p {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.contact-card a {
+    display: inline-block;
+    color: #C7A66A;
+    text-decoration: none;
+    border-bottom: 1px solid #C7A66A;
+    padding-bottom: 3px;
+    margin: 8px 0 15px;
+    transition: color 0.3s;
+}
+
+.contact-card a:hover {
+    color: #F2E8D8;
+}
+
+/* RESPONSIVIDADE DO CONTATO */
+
+@media (max-width: 768px) {
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-card {
+        padding: 30px 20px;
+    }
+
+    .contact-header h2 {
+        font-size: 32px;
+    }
+}
+
+/* RODAPÉ */
+
+.footer {
+    background-color: #17110E;
+    padding: 55px 20px;
+    text-align: center;
+    border-top: 1px solid #A88B5B;
+}
+
+.footer-logo {
+    display: inline-block;
+    color: #C7A66A;
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    text-decoration: none;
+    margin-bottom: 15px;
+}
+
+.footer p {
+    color: #F2E8D8;
+    margin-bottom: 8px;
+}
+
+.footer-line {
+    width: 80%;
+    max-width: 500px;
+    height: 1px;
+    background-color: #594633;
+    margin: 30px auto;
+}
+
+.footer span {
+    color: #A88B5B;
+    font-size: 13px;
+}
