@@ -587,6 +587,10 @@ footer {
     display:block;
 }
 
+.gallery-item:nth-child(3) .gallery-image img {
+    object-position: center;
+}
+
 .gallery-image:hover {
     transform: scale(1.03);
     border-color: #C7A66A;
@@ -667,6 +671,16 @@ footer {
 
 .contact-info p {
     margin: 0;
+}
+
+.contact-card .contact-info {
+    justify-content: center;
+    text-align: left;
+}
+
+.contact-card > a {
+    display: inline-block;
+    margin-bottom: 18px;
 }
 
 .contact-card:hover {
@@ -759,4 +773,11 @@ footer {
 .footer span {
     color: #A88B5B;
     font-size: 13px;
+}
+
+.developer-credit {
+    color: #A89F95;
+    font-size: 13px;
+    margin-top: 18px;
+    opacity: 0.85;
 }
