@@ -782,14 +782,8 @@ footer {
     opacity: 0.85;
 }
 
-.developer-links {
-    display: flex;
-    justify-content: center;
-    gap: 18px;
-    margin-top: 8px;
-}
-
-.developer-links a {
+.developer-links a,
+.developer-links a:visited {
     color: #A89F95;
     font-size: 12px;
     text-decoration: none;
